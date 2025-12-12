@@ -1,0 +1,79 @@
+
+.btn-theme-toggle {
+  background: linear-gradient(135deg, #1D2199 0%, #3a4bc9 100%);
+  color: #ffffff;
+  border: 2px solid #1D2199;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(29, 33, 153, 0.3);
+  white-space: nowrap;
+}
+
+.btn-theme-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(29, 33, 153, 0.5);
+  background: linear-gradient(135deg, #3a4bc9 0%, #1D2199 100%);
+}
+
+.btn-theme-toggle i {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.btn-theme-toggle:hover i {
+  transform: scale(1.2) rotate(10deg);
+}
+
+#content-adult,
+#content-kids {
+  transition: opacity 0.3s ease;
+}
+
+.logo-icon,
+.logo-footer {
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .btn-theme-toggle .toggle-text {
+    display: none;
+  }
+  
+  .btn-theme-toggle {
+    padding: 10px;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    border-radius: 50%;
+  }
+}
+
+.btn-perfil {
+  border: 1px solid #1a1a1a;
+  background: #f8c630;
+  color: #1a1a1a;
+  padding: 6px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.btn-perfil:hover {
+  background: #f89f30;
+  transform: translateY(-1px);
+}
+
+/* Acessibilidade */
+.btn-theme-toggle:focus-visible {
+  outline: 3px solid #3a4bc9;
+  outline-offset: 2px;
+}
